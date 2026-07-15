@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Website</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f6fa;
+    color: #1f2430;
+  }
+
+  /* ---------- Header  ---------- */
+  header {
+    background: #2f6fed;
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+  }
+
+  header p {
+    font-size: 16px;
+    opacity: 0.9;
+  }
+
+  /* ---------- Section common style ---------- */
+  section {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 50px 24px;
+  }
+
+  section h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #2f6fed;
+    display: inline-block;
+    padding-bottom: 6px;
+  }
+
+  /* ---------- About Section ---------- */
+  #about p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #444a55;
+  }
+
+  /* ---------- Skills Section ---------- */
+  #skills {
+    background: #ffffff;
+  }
+
+  .skill-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 16px;
+  }
+
+  .skill-list li {
+    background: #eef2ff;
+    color: #2f6fed;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  /* ---------- Interests Section ---------- */
+  .interest-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 16px;
+  }
+
+  .interest-cards .card {
+    background: #ffffff;
+    border: 1px solid #e2e5eb;
+    border-radius: 10px;
+    padding: 18px;
+    width: calc(50% - 8px);
+  }
+
+  .interest-cards .card h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+    color: #2f6fed;
+  }
+
+  .interest-cards .card p {
+    font-size: 13px;
+    color: #6b7280;
+  }
+
+  /* ---------- Contact Section ---------- */
+  #contact {
+    background: #ffffff;
+    text-align: center;
+  }
+
+  #contact p {
+    margin: 6px 0;
+    font-size: 15px;
+  }
+
+  #contact a {
+    color: #2f6fed;
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  /* ---------- Footer ---------- */
+  footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+    color: #6b7280;
+  }
+
+  /* ----------  responsive ---------- */
+  @media (max-width: 500px) {
+    .interest-cards .card {
+      width: 100%;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <!-- ===== Header  ===== -->
+  <header>
+    <h1><b>NOOR FATIMAH</b></h1>
+    <p>Web Developer Intern | Learning HTML &amp; CSS</p>
+  </header>
+
+  <!-- ===== About Me ===== -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hi! My name is Noor Fatimah. I am currently doing an internship where I am
+      learning web development. I enjoy building small projects and I am
+      excited to grow my skills in HTML, CSS, and JavaScript. This is my
+      personal website built as part of my internship task.
+    </p>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <ul class="skill-list">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>Basic JavaScript</li>
+      <li>Problem Solving</li>
+      <li>Team Work</li>
+    </ul>
+  </section>
+
+  <!-- ===== Interests ===== -->
+  <section id="interests">
+    <h2>My Interests</h2>
+    <div class="interest-cards">
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>Learning to build websites and improve my coding skills every day.</p>
+      </div>
+      <div class="card">
+        <h3>Reading</h3>
+        <p>I like reading books that help me learn new things.</p>
+      </div>
+      <div class="card">
+        <h3>Music</h3>
+        <p>Listening to music helps me relax after studying.</p>
+      </div>
+      <div class="card">
+        <h3>Traveling</h3>
+        <p>I enjoy exploring new places whenever I get the chance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: noorfatimah72923@gmail.com</p>
+    <p>Phone: 0315-2970019</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Noor Fatimah. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
